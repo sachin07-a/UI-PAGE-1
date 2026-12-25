@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # 🎓 EDUFLEX — Modern Learning Platform UI
 
@@ -11,6 +11,14 @@
 
 <p align="center">
   <strong>A handcrafted, clean, and elegant educational landing page UI built with pure HTML5 & CSS3 Flexbox.</strong>
+</p>
+
+<p align="center">
+  <a href="https://sachin07-a.github.io/UI-PAGE-1/"><img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-22c55e?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo" /></a>
+</p>
+
+<p align="center">
+  🔗 <strong>Live Link:</strong> <a href="https://sachin07-a.github.io/UI-PAGE-1/">https://sachin07-a.github.io/UI-PAGE-1/</a>
 </p>
 
 <p align="center">
